@@ -15,6 +15,12 @@ probe alone settles the maze -- it either reaches S at the true
 distance or exhausts the pocket, proving -1 -- without ever scanning
 the large component S may sit in. If the probe hits its cap, it is
 abandoned and the main search runs exactly as it would without it.
+
+Optimization pass, 9 Dec 2026: bit-parallel BFS (per-row integers and
+one whole-grid bigint), bidirectional BFS, and density-dispatched A*
+were each built and A/B-measured against this solver on identical
+inputs; all lost or tied (bit-parallel up to 18x slower on serpentine
+batches, A* tied everywhere), so this solver is retained unchanged.
 """
 
 import os

@@ -1,0 +1,12 @@
+# Secrets and local-only files: never commit these.
+*keypair*.json
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.makefun/credentials
+transcripts/
+transcripts.tar.gz
+__pycache__/
+*.pyc
